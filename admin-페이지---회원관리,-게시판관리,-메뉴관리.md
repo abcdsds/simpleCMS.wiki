@@ -85,6 +85,23 @@
 * 하위메뉴가 있는 메뉴는 삭제 불가능.
 
 
+게시판 스키마
+===
+
+![image](https://user-images.githubusercontent.com/50533198/84946534-d55f8480-b123-11ea-9d72-c453e8a89f8a.png)
+
+
+게시판 매니저 스키마
+===
+
+![image](https://user-images.githubusercontent.com/50533198/84946619-f1fbbc80-b123-11ea-98f3-e8a806c23694.png)
+
+
+메뉴 스키마
+===
+
+![image](https://user-images.githubusercontent.com/50533198/84946708-13f53f00-b124-11ea-9d77-9525e9e5f1d0.png)
+
 
 
 
