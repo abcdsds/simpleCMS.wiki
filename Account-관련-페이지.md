@@ -1,8 +1,12 @@
 스키마
 ===
 
+![image](https://user-images.githubusercontent.com/50533198/84941993-261faf00-b11d-11ea-92fc-88b213c697d9.png)
+
 회원가입
 ====
+![image](https://user-images.githubusercontent.com/50533198/84941822-de008c80-b11c-11ea-9914-6ca98b60979a.png)
+
 
 로그인
 ===
