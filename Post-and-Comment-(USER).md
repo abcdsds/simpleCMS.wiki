@@ -19,6 +19,8 @@
 ![image](https://user-images.githubusercontent.com/50533198/84942332-9b8b7f80-b11d-11ea-9604-79a68597fc3c.png)
 
 * 자신의 글일 경우 우측 상단에 수정 삭제가 뜨며 수정과 삭제가 가능함.
+* 조회수는 중복체크 방지를 위해 쿠키를 사용.
+* up버튼을 누르면 up이 증가 down버튼을 누르면 down이 증가하지만 한번만 가능함.
 
 게시글 수정
 ===
@@ -36,9 +38,13 @@
 ![image](https://user-images.githubusercontent.com/50533198/84943331-2faa1680-b11f-11ea-8101-32f136debaaa.png)
 
 * 게시글 뷰 페이지 하단에 위치하고 있음.
+
 * querydsl로 post 데이터를 가져올때 같이 가져옴.
   * parent가 없는 댓글만 가져온후 그 하위 데이터들을 join해서 가져온후 출력
+
 * 자기가 작성한 댓글에만 수정 삭제 버튼이 뜸.
+
+* up버튼을 누르면 up이 증가 down버튼을 누르면 down이 증가하지만 한번만 가능함.
 
 댓글 수정
 ===
@@ -66,5 +72,10 @@
 
 ![image](https://user-images.githubusercontent.com/50533198/84946376-8fa2bc00-b123-11ea-9336-86caacb6bf09.png)
 
+
+게시글 댓글 투표 스키마
+===
+
+![image](https://user-images.githubusercontent.com/50533198/84946926-60407f00-b124-11ea-9c81-a02a7c59bbfa.png)
 
 
