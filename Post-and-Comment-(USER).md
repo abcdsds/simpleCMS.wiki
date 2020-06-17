@@ -53,3 +53,18 @@
 
 * 실제로 삭제되진 않고 deleted 필드의 값이 Y로 변경됨
   * 댓글이 대댓글일경우 삭제된 댓글이라고 나옴.
+
+
+게시글 스키마
+===
+
+![image](https://user-images.githubusercontent.com/50533198/84946417-a34e2280-b123-11ea-8535-7fa09bc8dc99.png)
+
+
+댓글 스키마
+===
+
+![image](https://user-images.githubusercontent.com/50533198/84946376-8fa2bc00-b123-11ea-9336-86caacb6bf09.png)
+
+
+
