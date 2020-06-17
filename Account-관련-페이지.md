@@ -1,8 +1,3 @@
-스키마
-===
-
-![image](https://user-images.githubusercontent.com/50533198/84941993-261faf00-b11d-11ea-92fc-88b213c697d9.png)
-
 회원가입
 ====
 ![image](https://user-images.githubusercontent.com/50533198/84941822-de008c80-b11c-11ea-9914-6ca98b60979a.png)
@@ -62,5 +57,15 @@
 * 이메일 입력시 이메일로 인증링크가 발송됨.
 * 인증링크로 접속시 패스워드 변경이 가능함.
 
+
+회원 스키마
+===
+
+![image](https://user-images.githubusercontent.com/50533198/84941993-261faf00-b11d-11ea-92fc-88b213c697d9.png)
+
+알림 스키마
+===
+
+![image](https://user-images.githubusercontent.com/50533198/84947023-82d29800-b124-11ea-9645-229f0d95029c.png)
 
 
